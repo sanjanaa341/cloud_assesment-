@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    .flex-container {
+      display: flex;
+      flex-direction: row;
+      background-color: yellow;
+      justify-content: space-between;
+    }
+
+    .flex-container>div {
+      background-color: cyan;
+      width: 500px;
+      margin: 10px;
+      text-align: center;
+      line-height: 75px;
+      font-size: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="bg-black">
+    <ul class="flex space-x-6">
+      <li>
+        <a href="./index.html" class="text-white">Home</a>
+      </li>
+      <li>
+        <a href="./About.html" class="text-white">About</a>
+      </li>
+      <li>
+        <a href="./Contact.html" class="text-white">Contact</a>
+      </li>
+      <li>
+        <a href="./More.html" class="text-white">More</a>
+      </li>
+    </ul>
+
+  </nav>
+
+  <div class="flex-container">
+
+    <div>
+      <h6>example</h6>
+      <img src="https://tse3.mm.bing.net/th/id/OIP.U_VJuupQohwnzXcKMztqWgHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        width="250" height="150">
+      <p>text below image</p>
+    </div>
+
+    <div
+      style="background-image: url('https://static.vecteezy.com/system/resources/thumbnails/025/220/125/small_2x/picture-a-captivating-scene-of-a-tranquil-lake-at-sunset-ai-generative-photo.jpg')">
+      <p>another example with image as background <br />
+        consider this as a paragraph
+      </p>
+    </div>
+  </div>
+
+
+
+  <footer class="bg-purple-300">
+
+    <h1 class="text-lime-200"> this is footer</h1>
+
+  </footer>
+
+</body>
+
+</html>
